@@ -2,7 +2,7 @@
 
 I'm a full-stack developer from Cavite, Philippines. I build web apps with React, TypeScript, .NET and SQL, and I'm available for full-time and freelance work.
 
-**[See my portfolio](https://code-with-micha.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/micha-tamado-6481522b9/) · [Email](mailto:michatamado28@gmail.com)
+**[See my portfolio](https://code-with-micha.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/michaela-raquin/) · [Email](mailto:michatamado28@gmail.com)
 
 ## Projects
 
