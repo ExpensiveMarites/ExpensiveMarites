@@ -8,7 +8,7 @@ I'm a full-stack developer from Cavite, Philippines. I build web apps with React
 
 - **[AfterSchool Parent Portal](https://github.com/ExpensiveMarites/Parent-Registration-System-With-Stripe):** parents register their children for classes and pay online with Stripe. Built with TanStack Start, Supabase and PostgreSQL, with 54 automated tests.
 - **[CineVerse](https://github.com/ExpensiveMarites/CineVerse):** a movie and TV discovery app with trailers, filters and synced favorites. [Try it live](https://cine-verse-ebon.vercel.app).
-- **[Code With Micha](https://github.com/ExpensiveMarites/Code-With-Micha):** my portfolio, designed like a social media feed.
+- **[Code With Micha](https://github.com/ExpensiveMarites/Code-With-Micha):** my portfolio, built as a 3D project gallery.
 
 ## Experience
 
